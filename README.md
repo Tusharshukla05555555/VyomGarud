@@ -9,6 +9,20 @@ A modern, responsive landing page for VyomGarud - a UAV/drone systems company wi
 - **Smooth Animations**: Powered by Framer Motion for engaging user experience
 - **Performance Optimized**: Built with Next.js 14 and React 18
 
+## 📸 Screenshots
+
+### Desktop View (1920x1080)
+![Desktop Full Page](screenshots/desktop-full.png)
+
+### Tablet View (768x1024)
+![Tablet Full Page](screenshots/tablet-full.png)
+
+### Mobile View (375x667)
+![Mobile Full Page](screenshots/mobile-full.png)
+
+### Hero Section
+![Hero Section](screenshots/hero-section.png)
+
 ## 🎨 Design System
 
 ### Colors
